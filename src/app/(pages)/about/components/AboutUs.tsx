@@ -29,10 +29,10 @@ const AboutUs = () => {
                 </span>
                 <p className="mt-16" data-aos="fade-left" data-aos-duration={700}>
                  g-net is a full-service web development company specializing in creating custom, responsive, and user-friendly websites and web applications. With a team of skilled developers, designers, and digital strategists, we help businesses of all sizes establish a strong online presence and achieve their digital goals.
-                   </p> <p className="mt-16" data-aos="fade-left" data-aos-duration={700}>g-net solutions Coimbatore was previously located at PSG Software Park, Coimbatore, and has since relocated to Lakshmi Nagar, Thanneer Pandal, (near Coimbatore TIDEL Park).
+                   </p> <p className="mt-16" data-aos="fade-left" data-aos-duration={700}>g-net solutions Coimbatore was previously located at PSG STEP, Coimbatore, and has since relocated to Lakshmi Nagar, Thanneer Pandal, (near Coimbatore TIDEL Park).
                 </p>
                 <p className="mt-16" data-aos="fade-left" data-aos-duration={700}>
-                With a proven track record of creating hundreds of websites and customized application software, we bring your vision to life with innovation and expertise. Partner with us to take your digital presence to the next level.
+                With a proven track record of creating 1000+ websites and customized application software, we bring your vision to life with innovation and expertise. Partner with us to take your digital presence to the next level.
                 </p>
                
               </div>

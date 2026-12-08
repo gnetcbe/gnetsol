@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 
 /* 🔥 LAZY-LOADED SECTIONS — no loading placeholders to avoid blocking SSR */
 const AboutUs = dynamic(() => import('./components/AboutUs'))
+const OurStory = dynamic(() => import('./components/OurStory'))
 const CounterArea = dynamic(() => import('./components/CounterArea'))
 const Choose = dynamic(() => import('./components/Choose'))
 const WhyGnet = dynamic(() => import('./components/WhyGnet'))
@@ -122,6 +123,7 @@ const Page = () => {
       <main>
         <Hero />
         <AboutUs />
+        <OurStory />
         <CounterArea />
         <Choose />
         <WhyGnet />
