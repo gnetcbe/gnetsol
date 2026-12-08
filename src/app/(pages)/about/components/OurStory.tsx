@@ -45,9 +45,7 @@ export default function OurStory() {
           <h2>Our Journey</h2>
           <p>
             From a web design and hosting company to a complete technology partner for websites,
-            custom software, business email, e-commerce, digital marketing and AI chatbots. We have
-            delivered <strong>1000+ websites and digital projects</strong> for clients ranging from
-            start-ups to established enterprises.
+            custom software, business email, e-commerce, digital marketing and AI chatbots.
           </p>
         </div>
 
@@ -99,15 +97,14 @@ export default function OurStory() {
               A first-generation entrepreneur who saw the potential of digital technology early.
             </p>
             <p>
-              A distinguished alumnus of the PSG Institutions, Mr. Ramesh gained experience in the
+              A distinguished alumnus of the PSG Institutions, Mr. Ramesh completed his schooling at{' '}
+              <strong>Sarvajana Higher Secondary School, Coimbatore</strong>, earned a <strong>Bachelor of Commerce (B.Com.)</strong>{' '}
+              from <strong>PSG College of Arts &amp; Science</strong>, and obtained a <strong>Master of Business Administration
+              (MBA)</strong> from <strong>PSG College of Technology</strong>. He gained experience in the
               textile and foundry sectors before founding G-Net. His focus on innovation, customer
               value and long-term relationships has taken the company from web services to a
               diversified technology enterprise.
             </p>
-            <ul>
-              <li>B.Com., PSG College of Arts &amp; Science</li>
-              <li>MBA, PSG College of Technology</li>
-            </ul>
           </div>
         </div>
       </Container>
@@ -343,20 +340,9 @@ export default function OurStory() {
           color: #ffffff;
           margin-bottom: 16px;
         }
-        .bio ul {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 12px;
-          list-style: none;
-          padding: 0;
-          margin: 26px 0 0;
-        }
-        .bio li {
-          padding: 8px 18px;
-          border-radius: 40px;
-          font-size: 14px;
-          color: #d1fae5;
-          border: 1px solid rgba(67, 206, 162, 0.5);
+        .bio strong {
+          font-weight: 700;
+          color: #43cea2;
         }
         @media (max-width: 992px) {
           .platforms,
