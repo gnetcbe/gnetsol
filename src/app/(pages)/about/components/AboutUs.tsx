@@ -26,13 +26,13 @@ const AboutUs = () => {
               g-net <span className="accent">solutions</span>
             </h1>
             <p className="lead-text" data-aos="fade-left" data-aos-duration={700}>
-              G-Net Solutions Pvt. Ltd. is a <strong>technology-driven digital solutions company</strong> headquartered in Coimbatore, Tamil Nadu, with over two decades of experience in delivering innovative web, software, and digital transformation solutions to businesses across industries.
+              G-Net Solutions Coimbatore Pvt. Ltd. is a <strong>technology-driven digital solutions company</strong> headquartered in Coimbatore, Tamil Nadu, with over two decades of experience in delivering innovative web, software, and digital transformation solutions to businesses across industries.
             </p>
             <p data-aos="fade-left" data-aos-duration={700}>
               Established in 2001 and incorporated as a Private Limited Company in 2004, G-Net has consistently evolved alongside changing technologies and business requirements. From its inception as a web design and hosting company, the organization has grown into a comprehensive technology partner offering a broad portfolio of services, including website development, custom software solutions, business email services, e-commerce platforms, digital marketing, and AI-powered chatbot solutions.
             </p>
             <p data-aos="fade-left" data-aos-duration={700}>
-              Over the years, G-Net has successfully delivered 1000+ websites, web applications, and business software solutions, enabling organizations to enhance their operational efficiency, strengthen customer engagement, and accelerate digital growth. The company&apos;s commitment to quality, innovation, and customer-centric service has earned the trust of clients ranging from start-ups and SMEs to established enterprises.
+              Over the years, G-Net has successfully delivered 500+ websites, web applications, and business software solutions, enabling organizations to enhance their operational efficiency, strengthen customer engagement, and accelerate digital growth. The company&apos;s commitment to quality, innovation, and customer-centric service has earned the trust of clients ranging from start-ups and SMEs to established enterprises.
             </p>
           </Col>
         </Row>

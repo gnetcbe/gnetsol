@@ -154,7 +154,7 @@ export const countData: CounterType[] = [
     title: 'Years of Industry Experience',
   },
   {
-    count: '1000+',
+    count: '500+',
     title: 'Websites & Digital Projects',
   },
   {

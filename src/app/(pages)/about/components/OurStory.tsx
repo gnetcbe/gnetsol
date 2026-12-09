@@ -12,7 +12,7 @@ const milestones = [
   {
     year: '2004',
     title: 'Private Limited Company',
-    desc: 'Incorporated as G-Net Solutions Pvt. Ltd., growing beyond web design and hosting.',
+    desc: 'Incorporated as G-Net Solutions Coimbatore Pvt. Ltd., growing beyond web design and hosting.',
   },
   {
     year: 'Today',
